@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main()
+{
+    printf("Hello Junayed");
+    printf("How are you?");
+    return0;
+}
+// Hello Junayed
+// How are you
